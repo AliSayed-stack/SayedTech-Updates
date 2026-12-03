@@ -1,11 +1,11 @@
 {
-  "version": "2.25",
+  "version": "2.27",
   "source": {
-    "url": "https://github.com/AliSayed-stack/SayedTech-Updates/releases/download/v2.25/SayedTech_Stage1-2.25.zip",
-    "sha256": "5b9e04279a7f4a2503393955dafea3f7471303e05f8c50f062e2f4c0cdb1c186"
+    "url": "https://github.com/AliSayed-stack/SayedTech-Updates/releases/download/v2.27/SayedTech_Stage1-2.27.zip",
+    "sha256": "c243154202537512c89dcac76769ca789bd9d1195726a2c2b9bf749abd4f2c39"
   },
   "installer": {
-    "url": "https://github.com/AliSayed-stack/SayedTech-Updates/releases/download/v2.25/SayedTech-Setup-Windows-x64.exe",
-    "sha256": "369af8725d39071d08d3dc52aa1ffcb722f5e3bc561861babc72142c53f84772"
+    "url": "https://github.com/AliSayed-stack/SayedTech-Updates/releases/download/v2.27/SayedTech-Setup-Windows-x64.exe",
+    "sha256": "60c1e00b0e13eac38b694572bb5962660cbd5aa929de9a29e7ac87b70d2716ad"
   }
 }
