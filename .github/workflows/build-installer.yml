@@ -56,10 +56,11 @@ jobs:
           $packages = @(Get-ChildItem -LiteralPath $env:GITHUB_WORKSPACE -File -Filter 'SayedTech_Stage1-*.zip' |
             Where-Object { $_.Name -match '^SayedTech_Stage1-(\d+\.\d+(?:\.\d+)?)\.zip$' } |
             ForEach-Object {
-              [pscustomobject]@{ File=$_.FullName; Version=[version]([regex]::Match($_.Name, '^SayedTech_Stage1-(\d+\.\d+(?:\.\d+)?)\.zip$').Groups[1].Value) }
-            } | Sort-Object Version -Descending)
+              $label = [regex]::Match($_.Name, '^SayedTech_Stage1-(\d+\.\d+(?:\.\d+)?)\.zip$').Groups[1].Value
+              [pscustomobject]@{ File=$_.FullName; Version=[version]$label; VersionLabel=$label }
+            } | Sort-Object { $_.Version }, { $_.VersionLabel.Length } -Descending)
           if ($packages.Count -eq 0) { throw 'No versioned source ZIP in repository.' }
-          $version = $packages[0].Version.ToString()
+          $version = $packages[0].VersionLabel
           $tag = if ($version.StartsWith('0.')) { 'v.' + $version.Substring(2) } else { 'v' + $version }
           gh release view "$tag" --repo "$env:GITHUB_REPOSITORY" *> $null
           if ($LASTEXITCODE -eq 0) {
