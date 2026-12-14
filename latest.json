@@ -1,24 +1,24 @@
 {
-  "version": "3.20",
+  "version": "3.23",
   "source": {
-    "url": "https://github.com/AliSayed-stack/SayedTech-Updates/releases/download/v3.20/SayedTech_Stage1-3.20.zip",
-    "sha256": "a292920012c80ea09155975a32076d0d09ab5424bc87d66bb2ade64d2aa5f4a7"
+    "url": "https://github.com/AliSayed-stack/SayedTech-Updates/releases/download/v3.23/SayedTech_Stage1-3.23.zip",
+    "sha256": "8086b3216ba1b94ce2034d87fcee2a22ddfc9f8124a334dd7fed06431a6ead94"
   },
   "installer": {
-    "url": "https://github.com/AliSayed-stack/SayedTech-Updates/releases/download/v3.20/SayedTech-Setup-Windows-x64.exe",
-    "sha256": "61caefa1d7b1a6b1aeaa5bf79b4ee18d8d701d55fcddcc09b2eebebc18d2ea79"
+    "url": "https://github.com/AliSayed-stack/SayedTech-Updates/releases/download/v3.23/SayedTech-Setup-Windows-x64.exe",
+    "sha256": "9ee81d785be39eda7181dd84283e3b0cd2ed1b3cd759ea8f601e04739d9dc3db"
   },
   "inventory": {
-    "url": "https://github.com/AliSayed-stack/SayedTech-Updates/releases/download/v3.20/SayedTech-Windows-inventory.json",
-    "sha256": "ad87f3e57b22807bba2b8203f4831c73eb446822212ad0d7c11986fba79a8eed"
+    "url": "https://github.com/AliSayed-stack/SayedTech-Updates/releases/download/v3.23/SayedTech-Windows-inventory.json",
+    "sha256": "ba3d82b3893e0e42fec756c69c3e98895a1ded1f5c80f35fa4c1187389a5cc23"
   },
   "incremental": {
-    "base": "3.18",
+    "base": "3.20",
     "inventory": {
-      "url": "https://github.com/AliSayed-stack/SayedTech-Updates/releases/download/v3.18/SayedTech-Windows-inventory.json",
-      "sha256": "808c07c237557043251c1f5fdda3f22176dd889681156dd3a263dc7f272cc0f9"
+      "url": "https://github.com/AliSayed-stack/SayedTech-Updates/releases/download/v3.20/SayedTech-Windows-inventory.json",
+      "sha256": "ad87f3e57b22807bba2b8203f4831c73eb446822212ad0d7c11986fba79a8eed"
     },
-    "url": "https://github.com/AliSayed-stack/SayedTech-Updates/releases/download/v3.20/SayedTech-Update-Windows-x64.exe",
-    "sha256": "58d631732827cbb88246a957bfc75084e935791327efc135e8eacb10df1588f1"
+    "url": "https://github.com/AliSayed-stack/SayedTech-Updates/releases/download/v3.23/SayedTech-Update-Windows-x64.exe",
+    "sha256": "56e424ae305c1b64b2fa94dae00fb7f5206c5df26025bd9c0d61fd381a3b4d76"
   }
 }
