@@ -1,15 +1,24 @@
 {
-  "version": "3.94",
+  "version": "3.95",
   "source": {
-    "url": "https://github.com/AliSayed-stack/SayedTech-Updates/releases/download/v3.94/SayedTech_Stage1-3.94.zip",
-    "sha256": "8178bec4428f28ce6017131085933f83557e9e46470d88143742b480202db963"
+    "url": "https://github.com/AliSayed-stack/SayedTech-Updates/releases/download/v3.95/SayedTech_Stage1-3.95.zip",
+    "sha256": "9d2615bd0e742bf3fe0aa3136e9d96e500db097c67ea1751a2bd7fa4e5c40e13"
   },
   "installer": {
-    "url": "https://github.com/AliSayed-stack/SayedTech-Updates/releases/download/v3.94/SayedTech-Setup-Windows-x64.exe",
-    "sha256": "34808bed43b4ded4e15d06edfb29106c7ee91749308a2c4c9d35de73eada4e1c"
+    "url": "https://github.com/AliSayed-stack/SayedTech-Updates/releases/download/v3.95/SayedTech-Setup-Windows-x64.exe",
+    "sha256": "5effec66e52ad81c9e3dd7fcb4b34cdc24ccdf3de9afd1ea9836fbd7a7facb97"
   },
   "inventory": {
-    "url": "https://github.com/AliSayed-stack/SayedTech-Updates/releases/download/v3.94/SayedTech-Windows-inventory.json",
-    "sha256": "340e8197b0244bfba091d54e277cc8ecbc7cf5eceebeb45a13b7d6bcc31243fe"
+    "url": "https://github.com/AliSayed-stack/SayedTech-Updates/releases/download/v3.95/SayedTech-Windows-inventory.json",
+    "sha256": "27b6046240d041a9aa89e8d2fc81e3e052d1d139e1d4514c69b85c0ab70623cb"
+  },
+  "incremental": {
+    "base": "3.94",
+    "inventory": {
+      "url": "https://github.com/AliSayed-stack/SayedTech-Updates/releases/download/v3.94/SayedTech-Windows-inventory.json",
+      "sha256": "340e8197b0244bfba091d54e277cc8ecbc7cf5eceebeb45a13b7d6bcc31243fe"
+    },
+    "url": "https://github.com/AliSayed-stack/SayedTech-Updates/releases/download/v3.95/SayedTech-Update-Windows-x64.exe",
+    "sha256": "e75a19710fccdd59206bab89f8a33e7c9e4060b7cbe4da270fbddad309574723"
   }
 }
